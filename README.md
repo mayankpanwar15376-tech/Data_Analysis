@@ -39,13 +39,13 @@ The analysis moves from raw, messy data through cleaning, feature engineering, a
 
 ### 1. What is the most frequent genre on the platform?
 
-![Genre Distribution](images/genre_distribution.png)
+![Genre Distribution](genre_distribution.png)
 
 **Drama is the most frequent genre**, appearing in more than **14%** of all titles across 19 genres — a clear signal of where the platform's content library is concentrated.
 
 ### 2. Which genres earn the highest audience ratings?
 
-![Vote Average Distribution](images/vote_average_distribution.png)
+![Vote Average Distribution](vote_average_distribution.png)
 
 **25.5% of the dataset falls into the "popular" rating tier** (6,520 rows), and **Drama again leads**, accounting for over **18.5%** of all popularly-rated movies — meaning Drama isn't just the most common genre, it's also disproportionately well-received.
 
@@ -60,7 +60,7 @@ The gap between the highest and lowest popularity scores is enormous (5,083.95 v
 
 ### 4. Which year had the most releases?
 
-![Release Year Distribution](images/release_year_distribution.png)
+![Release Year Distribution](release_year_distribution.png)
 
 **2020 had the highest number of filmed movies** in the dataset, marking the peak release year.
 
